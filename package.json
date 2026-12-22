@@ -1,6 +1,6 @@
 {
   "name": "@harvard-lts/mirador-canvaslink",
-  "version": "2.0.4",
+  "version": "2.0.5",
   "description": "Mirador 4 plugin to share image link through social media",
   "keywords": [
     "iiif",
@@ -48,7 +48,7 @@
     "parcel": "^2.8.3",
     "rollup": "^3.29.5",
     "url": "^0.11.4",
-    "vite": "^8.0.16",
+    "vite": "^8.4.5",
     "vitest": "^5.0.5"
   },
   "dependencies": {
